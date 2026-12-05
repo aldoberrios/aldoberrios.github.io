@@ -256,6 +256,9 @@ practitioners use language documentation? [El rol de las personas frente a los d
   #it.term #it.description
 ]
 
+
+/ *Berríos, A.* (2026, Dec 4).: _La historia de los sufijos -le y -küle en mapudungun_. Presentación en las II Jornadas Transcordillera SOCHIL - SAEL 2026.
+
 / *Berríos, A.* (2026, Nov 12).: _Theoretical implications of non-optimising phonologically conditioned suppletion: The case of the stative and ambulative suffixes in Mapudungun_. Ponencia presentada en el taller _Morphosyntactic conditioning of phonology in Stratal and parallel frameworks_ (PhonStraP), Barcelona, Cataluña.
 
 / *Berríos, A.*, Honeybone, P. & Molineaux, B. (2026, Sept 09):_Phonotactic change: the emergence of a coda constraint in Mapudungun_. Ponencia presentada en _Special interest panel: What is/are phonotactics?_, Linguistics Association of Great Britain (LAGB) Annual Conference 2026.

@@ -272,6 +272,9 @@
   #it.term #it.description
 ]
 
+
+/ *Berríos, A.* (2026, Dec 4).: _La historia de los sufijos -le y -küle en mapudungun_ [The history of suffixes -le and -küle in Mapudungun]. Online talk at the II Jornadas Transcordillera SOCHIL - SAEL 2026.
+
 / *Berríos, A.* (2026, Nov 12).: _Theoretical implications of non-optimising phonologically conditioned suppletion: The case of the stative and ambulative suffixes in Mapudungun_. Talk at the Morphosyntactic conditioning of phonology in Stratal and parallel frameworks (PhonStraP).
 
 / *Berríos, A.*, Honeybone, P. & Molineaux, B. (2026, Sept 09):_Phonotactic change: the emergence of a coda constraint in Mapudungun_. Talk at the _Special interest panel: What is/are phonotactics?_, Linguistics Association of Great Britain (LAGB) Annual Conference 2026.
@@ -339,9 +342,9 @@
 
 / *Berríos, A.* (2024, June 13).: _Today’s morphology is yesterday’s phonology_. PPLS Research Day 2024, University of Edinburgh.
 
-/ *Berríos, A.* (2023, November 2).: _Phoneme Frequency in Mapudungun_. 78th Language Lunch, University of Edinburgh, UK.
+// / *Berríos, A.* (2023, November 2).: _Phoneme Frequency in Mapudungun_. 78th Language Lunch, University of Edinburgh, UK.
 
-#pagebreak()
+
 
 #cv-section("Academic Service and Community Building")
 
